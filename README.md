@@ -1,0 +1,2 @@
+# Temporal-Convolutional-Network-Based-Indoor-Location-Recognition-Using-BLE-Signals
+This repository contains the implementation of a Temporal Convolutional Network (TCN)–based framework for indoor location recognition using Bluetooth Low Energy (BLE) RSSI signals, developed and evaluated on real-world data collected from a nursing care facility as part of the ABC 2026 Activity and Location Recognition Challenge (ALRC).
